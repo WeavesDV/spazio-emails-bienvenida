@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1240" viewBox="0 0 1600 1240" font-family="Arial, Helvetica, sans-serif">
   <defs>
     <linearGradient id="funnel" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#c98ba0"/>
-      <stop offset="100%" stop-color="#8f5a70"/>
+      <stop offset="0%" stop-color="#a9a0ab"/>
+      <stop offset="100%" stop-color="#7d7180"/>
     </linearGradient>
     <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 0 L 10 5 L 0 10 z" fill="#b87389"/>
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#928491"/>
     </marker>
   </defs>
 
@@ -18,25 +18,25 @@
   <!-- ================= EMBUDO ================= -->
   <!-- Bloque 1: correo 1 -->
   <g>
-    <polygon points="70,150 1530,150 1498,300 102,300" fill="#f3dbe2"/>
+    <polygon points="70,150 1530,150 1498,300 102,300" fill="#efe9ee"/>
     <text x="110" y="196" font-size="13" letter-spacing="2" fill="#a4607a">DÍA 0 · ENTRADA</text>
-    <text x="110" y="232" font-family="Georgia, serif" font-size="27" fill="#35243E">1 · Te doy la bienvenida a Spazio Bodywork®</text>
+    <text x="110" y="232" font-family="Georgia, serif" font-size="27" fill="#48414D">1 · Te doy la bienvenida a Spazio Bodywork®</text>
     <text x="110" y="266" font-size="16" fill="#5c5560">Quién está detrás y qué es la escuela. Aquí solo se gana confianza.</text>
     <text x="1490" y="232" text-anchor="end" font-size="15" fill="#433E49">Todos los suscriptores</text>
   </g>
 
   <!-- Bloque 2 -->
   <g>
-    <polygon points="130,330 1470,330 1438,470 162,470" fill="#eec7d3"/>
+    <polygon points="130,330 1470,330 1438,470 162,470" fill="#e6dfe8"/>
     <text x="170" y="372" font-size="13" letter-spacing="2" fill="#a4607a">DÍA 2 · EL ENFOQUE</text>
-    <text x="170" y="406" font-family="Georgia, serif" font-size="26" fill="#35243E">2 · Tocar también es escuchar</text>
+    <text x="170" y="406" font-family="Georgia, serif" font-size="26" fill="#48414D">2 · Tocar también es escuchar</text>
     <text x="170" y="438" font-size="16" fill="#5c5560">Da criterio: esto no es un curso de técnicas. Filtra a quien busca otra cosa.</text>
     <text x="1430" y="406" text-anchor="end" font-size="15" fill="#433E49">Siguen leyendo</text>
   </g>
 
   <!-- Bloque 3 -->
   <g>
-    <polygon points="190,500 1410,500 1378,660 222,660" fill="#e5aabd"/>
+    <polygon points="190,500 1410,500 1378,660 222,660" fill="#dcd3dd"/>
     <text x="230" y="544" font-size="13" letter-spacing="2" fill="#7d4358">DÍA 5 · LA DECISIÓN</text>
     <text x="230" y="580" font-family="Georgia, serif" font-size="26" fill="#2d1d35">3 · Tres maneras de acercarte</text>
     <text x="230" y="612" font-size="16" fill="#4a3d46">Taller · Inmersión · Formación Anual, cada una con su botón. Más reseña de alumna.</text>
@@ -46,7 +46,7 @@
 
   <!-- Bloque 4 -->
   <g>
-    <polygon points="250,690 1350,690 1318,820 282,820" fill="#d38ba3"/>
+    <polygon points="250,690 1350,690 1318,820 282,820" fill="#928491"/>
     <text x="290" y="730" font-size="13" letter-spacing="2" fill="#6d3448">DÍA 9 · LAS DUDAS</text>
     <text x="290" y="764" font-family="Georgia, serif" font-size="25" fill="#2d1d35">4 · Las dudas que más nos llegan</text>
     <text x="290" y="794" font-size="15" fill="#40303a">“No he tocado a nadie”, “¿hace falta anatomía?”… respuestas + WhatsApp.</text>
@@ -55,35 +55,35 @@
 
   <!-- Bloque 5 -->
   <g>
-    <polygon points="310,850 1290,850 1258,980 342,980" fill="#b87389"/>
+    <polygon points="310,850 1290,850 1258,980 342,980" fill="#928491"/>
     <text x="350" y="890" font-size="13" letter-spacing="2" fill="#4e2233">DÍA 14 · EL CIERRE</text>
     <text x="350" y="924" font-family="Georgia, serif" font-size="25" fill="#ffffff">5 · ¿Cuándo empieza la próxima formación?</text>
-    <text x="350" y="954" font-size="15" fill="#f6e3ea">Dos puertas con fechas + WhatsApp como vía humana.</text>
+    <text x="350" y="954" font-size="15" fill="#f2eef4">Dos puertas con fechas + WhatsApp como vía humana.</text>
     <text x="1250" y="924" text-anchor="end" font-size="14" fill="#ffffff" font-weight="bold">Último aviso</text>
   </g>
 
   <!-- Salida -->
   <g>
-    <polygon points="370,1010 1230,1010 1198,1110 402,1110" fill="#35243E"/>
-    <text x="440" y="1050" font-size="13" letter-spacing="2" fill="#dbb6c6">SALIDA</text>
+    <polygon points="370,1010 1230,1010 1198,1110 402,1110" fill="#48414D"/>
+    <text x="440" y="1050" font-size="13" letter-spacing="2" fill="#e6dfe8">SALIDA</text>
     <text x="440" y="1086" font-family="Georgia, serif" font-size="24" fill="#ffffff">Reserva, WhatsApp o respuesta al correo</text>
   </g>
 
   <!-- Flecha lateral: salidas -->
   <g>
-    <line x1="1530" y1="580" x2="1580" y2="580" stroke="#b87389" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="1530" y1="580" x2="1580" y2="580" stroke="#928491" stroke-width="2" marker-end="url(#arrow)"/>
   </g>
 
   <!-- ================= LEYENDA INFERIOR ================= -->
   <g>
     <rect x="70" y="1145" width="1460" height="70" fill="#ffffff" rx="4"/>
-    <circle cx="100" cy="1180" r="7" fill="#b87389"/>
+    <circle cx="100" cy="1180" r="7" fill="#928491"/>
     <text x="118" y="1186" font-size="14" fill="#48414d">Cada correo tiene <tspan font-weight="bold">una sola acción</tspan>.</text>
 
-    <circle cx="500" cy="1180" r="7" fill="#d38ba3"/>
+    <circle cx="500" cy="1180" r="7" fill="#928491"/>
     <text x="518" y="1186" font-size="14" fill="#48414d">Filtra de arriba abajo: del <tspan font-weight="bold">conocimiento</tspan> a la <tspan font-weight="bold">decisión</tspan>.</text>
 
-    <circle cx="930" cy="1180" r="7" fill="#35243E"/>
+    <circle cx="930" cy="1180" r="7" fill="#48414D"/>
     <text x="948" y="1186" font-size="14" fill="#48414d">Las tres salidas se miden con <tspan font-weight="bold">utm_content=e1…e5</tspan>.</text>
   </g>
 </svg>
