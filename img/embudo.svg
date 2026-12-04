@@ -84,6 +84,6 @@
     <text x="518" y="1186" font-size="14" fill="#48414d">Filtra de arriba abajo: del <tspan font-weight="bold">conocimiento</tspan> a la <tspan font-weight="bold">decisión</tspan>.</text>
 
     <circle cx="930" cy="1180" r="7" fill="#48414D"/>
-    <text x="948" y="1186" font-size="14" fill="#48414d">Las tres salidas se miden con <tspan font-weight="bold">utm_content=e1…e5</tspan>.</text>
+    <text x="948" y="1186" font-size="14" fill="#48414d">Cada salida se puede <tspan font-weight="bold">contar por separado</tspan> para saber qué correo funciona.</text>
   </g>
 </svg>
