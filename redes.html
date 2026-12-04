@@ -35,7 +35,7 @@
   .flow{display:flex;align-items:stretch;gap:0;margin:22px 0 6px;flex-wrap:wrap}
   .flow .step{flex:1 1 0;min-width:130px;background:var(--pale);border:1px solid var(--line);padding:14px 12px;position:relative}
   .flow .step b{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--plum);margin-bottom:6px}
-  .flow .step span{font-size:13px;line-height:1.4;display:block}
+  .flow .step span{font-size:13.5px;line-height:1.45;display:block;color:#3f3944}
   .flow .step:after{content:"→";position:absolute;right:-11px;top:50%;transform:translateY(-50%);color:var(--plum);font-size:15px;background:#fff;padding:0 3px}
   .flow .step:last-child:after{content:""}
   .pieza{border-left:3px solid var(--plum);padding:2px 0 2px 14px;margin:18px 0}
@@ -44,7 +44,8 @@
   .pieza .cap{font-size:13.5px;background:var(--pale2);padding:10px 12px;margin:8px 0 0}
   .pieza .cap b{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--plum);display:block;margin-bottom:4px}
   .semana{background:var(--pale2);padding:8px 12px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#6d6370;margin:26px 0 8px}
-  @media (max-width:560px){ .card{padding:24px 20px} .flow .step:after{display:none} }
+  @media (max-width:640px){ .flow .step{flex:1 1 46%;margin-bottom:8px} .flow .step:after{display:none} }
+  @media (max-width:560px){ .card{padding:24px 20px} .flow .step{flex:1 1 100%} .cta-top a{display:block;width:100%;text-align:center;margin:0 0 10px} }
 </style>
 </head>
 <body>
