@@ -7,186 +7,200 @@
 <meta name="robots" content="noindex,nofollow">
 <style>
   :root{
-    --primary:#928490; --secondary:#DBC1AD; --textc:#433E49;
-    --accent:#35243E; --white:#FBF8F6; --paper:#F3E8EB;
+    --plum:#b87389; --plum-dk:#ad7184; --ink:#48414d;
+    --pale:#fbf6f7; --pale2:#f8f2f4; --line:#e8dde0; --white:#ffffff;
   }
   *{box-sizing:border-box}
-  body{margin:0;background:#EDE7E3;color:var(--textc);
-       font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;}
-  .wrap{max-width:760px;margin:0 auto;padding:36px 20px 70px}
-  .intro{background:var(--white);border-left:3px solid var(--secondary);padding:22px 26px;margin-bottom:34px}
-  .intro h1{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:27px;margin:0 0 8px;color:var(--accent)}
-  .intro p{margin:0 0 8px;font-size:14.5px;line-height:1.6;color:#5d5560}
-  .intro ul{margin:10px 0 0 18px;padding:0;font-size:14px;line-height:1.7;color:#5d5560}
-  .tag{display:inline-block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;
-       color:var(--primary);border:1px solid var(--secondary);padding:4px 9px;margin-bottom:14px}
-  .meta{font-size:12.5px;color:#6f6672;margin:0 0 10px;line-height:1.55}
-  .meta b{color:var(--textc);font-weight:600}
-  .meta .dia{display:inline-block;background:var(--accent);color:#fff;font-size:10.5px;
-       letter-spacing:.12em;text-transform:uppercase;padding:3px 8px;margin-right:7px;border-radius:2px}
+  body{margin:0;background:#efeae8;color:var(--ink);
+       font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:780px;margin:0 auto;padding:34px 18px 70px}
 
-  .mail{width:100%;max-width:640px;margin:0 auto 46px;background:#fff;
-        box-shadow:0 8px 26px rgba(53,36,62,.10)}
-  .mail .top{padding:22px 32px;border-bottom:1px solid #EFE9E5;text-align:center}
-  .mail .top .brand{font-family:Georgia,serif;font-size:15px;letter-spacing:.28em;
-        text-transform:uppercase;color:var(--accent);margin:0}
-  .mail .top .sub{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--primary);margin:5px 0 0}
+  /* ficha de la secuencia */
+  .intro{background:var(--white);padding:24px 26px;margin-bottom:32px;border-top:3px solid var(--plum)}
+  .intro .kick{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--plum);margin:0 0 8px}
+  .intro h1{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:26px;margin:0 0 10px;color:var(--ink)}
+  .intro p{margin:0 0 7px;font-size:14px;line-height:1.62;color:#5c5560}
+  .intro ol{margin:10px 0 0 18px;padding:0;font-size:13.5px;line-height:1.75;color:#5c5560}
+
+  /* meta de cada correo */
+  .meta{max-width:640px;margin:0 auto 8px;font-size:11.5px;color:#6f6672;line-height:1.6}
+  .meta .dia{display:inline-block;background:var(--plum);color:#fff;font-size:10px;letter-spacing:.14em;
+       text-transform:uppercase;padding:3px 9px;margin-right:8px}
+  .meta b{color:var(--ink)}
+
+  /* tarjeta = correo */
+  .mail{width:100%;max-width:640px;margin:0 auto 44px;background:var(--white);box-shadow:0 6px 22px rgba(72,65,77,.10)}
+  .head{background:var(--pale);padding:22px 30px;text-align:center;border-bottom:1px solid var(--line)}
+  .head img{height:56px;width:56px;display:inline-block;vertical-align:middle;margin-right:10px}
+  .head .wm{display:inline-block;vertical-align:middle;font-family:Georgia,serif;font-size:13px;
+        letter-spacing:.26em;text-transform:uppercase;color:var(--ink);text-align:left}
+  .head .wm span{display:block;font-family:Arial,Helvetica,sans-serif;font-size:8.5px;letter-spacing:.18em;
+        color:var(--plum);margin-top:3px}
   .hero{display:block;width:100%;height:auto}
-  .body{padding:34px 36px 30px}
-  .body h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:28px;
-           line-height:1.25;color:var(--accent);margin:0 0 18px}
-  .body p{font-size:16px;line-height:1.68;margin:0 0 16px;color:var(--textc)}
-  .body p.lead{font-size:17px}
-  .body strong{font-weight:600}
-  .cta{text-align:center;margin:28px 0 10px}
-  .cta a{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;
-         font-size:15px;letter-spacing:.04em;padding:15px 34px}
-  .firma{margin-top:26px;padding-top:20px;border-top:1px solid #EFE9E5}
-  .firma .name{font-family:Georgia,serif;font-style:italic;font-size:21px;color:var(--accent);margin:0 0 3px}
-  .firma .role{font-size:12.5px;letter-spacing:.06em;color:var(--primary);margin:0}
-  .mail .foot{background:var(--white);padding:22px 32px;text-align:center;border-top:1px solid #EFE9E5}
-  .mail .foot p{font-size:11.5px;line-height:1.75;color:#8d8490;margin:0 0 4px}
-  .mail .foot a{color:#8d8490}
-  .sep{height:1px;background:#DDD4D8;margin:0 auto 26px;max-width:640px}
+  .body{padding:32px 36px 28px}
+  .body .kick{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--plum);margin:0 0 10px}
+  .body h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:27px;line-height:1.28;
+           color:var(--ink);margin:0 0 18px}
+  .body p{font-size:15.5px;line-height:1.7;margin:0 0 15px;color:var(--ink)}
+  .body .hi{font-size:16px;margin-bottom:16px}
+  .body strong{font-weight:700}
+  .cta{text-align:center;margin:26px 0 8px}
+  .cta a{display:inline-block;background:var(--plum);color:#fff;text-decoration:none;font-size:12px;
+         letter-spacing:.14em;text-transform:uppercase;font-weight:700;padding:14px 28px;border-radius:2px}
+  .firma{margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
+  .firma img{height:58px;width:auto;display:block;margin:0 0 6px}
+  .firma .role{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--plum);margin:0}
+  .foot{background:var(--pale);padding:22px 30px 24px;text-align:center;border-top:1px solid var(--line)}
+  .foot .soc{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;margin:0 0 12px}
+  .foot .soc a{color:var(--plum);text-decoration:none;margin:0 7px}
+  .foot p{font-size:11px;line-height:1.8;color:#8b828c;margin:0 0 3px}
+  .foot a{color:#8b828c}
+  @media (max-width:520px){
+    .body{padding:26px 22px 22px}
+    .body h2{font-size:23px}
+    .head{padding:18px 16px}
+  }
 </style>
 </head>
 <body>
 <div class="wrap">
 
   <div class="intro">
-    <span class="tag">Secuencia de bienvenida</span>
+    <p class="kick">Secuencia de bienvenida</p>
     <h1>Cinco correos para suscriptores nuevos</h1>
-    <p>La secuencia completa, en orden y con los días de envío: día 0, 2, 5, 9 y 14. Mismo cabecero y mismo pie en todos, y la foto de Sujati en cada uno.</p>
-    <ul>
-      <li><b>1 · Día 0</b> — Bienvenida y quién está detrás.</li>
-      <li><b>2 · Día 2</b> — El contacto como forma de escuchar.</li>
-      <li><b>3 · Día 5</b> — Las tres propuestas de la escuela.</li>
-      <li><b>4 · Día 9</b> — Por dónde empezar.</li>
-      <li><b>5 · Día 14</b> — Seguimos explorando.</li>
-    </ul>
-    <p style="margin-top:12px"><b>Pendiente de cerrar:</b> el enlace de cada botón y el logo para el cabecero (ahora va el nombre escrito).</p>
+    <p>Mismo sistema visual que los correos que ya salen por Zoho: cabecera con el logo, banda rosa, titulares en serif, botones malva en mayúsculas y pie con redes y baja.</p>
+    <ol>
+      <li><b>Día 0</b> — Bienvenida y quién está detrás.</li>
+      <li><b>Día 2</b> — El contacto como forma de escuchar.</li>
+      <li><b>Día 5</b> — Las tres propuestas de la escuela.</li>
+      <li><b>Día 9</b> — Por dónde empezar.</li>
+      <li><b>Día 14</b> — Seguimos explorando.</li>
+    </ol>
+    <p style="margin-top:10px"><b>Pendiente:</b> el enlace de cada botón y los perfiles de redes del pie.</p>
   </div>
 
+  <!-- 1 -->
   <p class="meta"><span class="dia">Día 0</span><b>Correo 1 · al suscribirse</b><br>
-    Asunto: <b>Te doy la bienvenida a Spazio Bodywork®</b><br>
-    Preheader: Soy Sujati y quiero contarte qué encontrarás en la escuela.</p>
+    Asunto: <b>Te doy la bienvenida a Spazio Bodywork®</b> · Preheader: Soy Sujati y quiero contarte qué encontrarás en la escuela.</p>
   <div class="mail">
-    <div class="top"><p class="brand">Spazio Bodywork</p><p class="sub">Escuela de masaje californiano</p></div>
+    <div class="head"><img src="img/logo.png" alt="Spazio Bodywork"><span class="wm">Spazio Bodywork®<span>Escuela de masaje californiano</span></span></div>
     <img class="hero" src="img/e1.jpg" alt="Sujati, fundadora de Spazio Bodywork">
     <div class="body">
+      <p class="kick">Bienvenida</p>
       <h2>Te doy la bienvenida</h2>
-      <p class="lead">Hola, [Nombre]:</p>
+      <p class="hi">Hola, [Nombre]:</p>
       <p>Soy Sujati, fundadora y directora de Spazio Bodywork®. Desde hace más de veinte años acompaño la enseñanza del Masaje Californiano psicosomático en España. Mi recorrido está ligado al trabajo corporal, la presencia y la escucha; son cualidades que también forman parte de la manera de aprender en la escuela.</p>
       <p>En Spazio Bodywork® encontrarás distintas propuestas para acercarte a este trabajo: talleres introductorios, la Inmersión en la esencia Spazio Bodywork® y la Formación Anual. Cada una ofrece una forma diferente de conocer y profundizar en el masaje.</p>
       <p>En las formaciones, la práctica se acompaña de espacios para observar, preguntar e integrar lo aprendido. La experiencia de dar y recibir también permite acercarse al masaje desde el propio cuerpo.</p>
       <p>Me alegra que estés aquí. Ojalá estos correos te ayuden a conocer mejor la propuesta y a sentir qué camino puede tener sentido para ti.</p>
-      <div class="cta"><a href="#">Conoce las propuestas de Spazio Bodywork®</a></div>
-      <div class="firma"><p class="name">Sujati</p><p class="role">Fundadora y directora · Spazio Bodywork®</p></div>
+      <div class="cta"><a href="#">Conoce las propuestas</a></div>
+      <div class="firma"><img src="img/firma.png" alt="Sujati"><p class="role">Fundadora y directora · Spazio Bodywork®</p></div>
     </div>
     <div class="foot">
-      <p><b>Spazio Bodywork</b><br>+34 693 059 088 · www.spaziobodywork.com</p>
+      <p class="soc"><a href="#">Instagram</a>·<a href="#">Facebook</a>·<a href="#">YouTube</a></p>
+      <p><b>Spazio Bodywork®</b> · +34 693 059 088 · www.spaziobodywork.com</p>
       <p>Barcelona · Madrid · Málaga</p>
-      <p>Recibes este correo porque te has suscrito a Spazio Bodywork.<br><a href="#">Darse de baja</a></p>
+      <p>Recibes este correo porque te has suscrito a Spazio Bodywork.<br><a href="#">Darse de baja</a> · <a href="#">Preferencias</a></p>
     </div>
   </div>
 
-  <div class="sep"></div>
-
+  <!-- 2 -->
   <p class="meta"><span class="dia">Día 2</span><b>Correo 2 · dos días después</b><br>
-    Asunto: <b>El contacto también puede ser una forma de escuchar</b><br>
-    Preheader: Una mirada al tacto consciente y a la experiencia corporal.</p>
+    Asunto: <b>El contacto también puede ser una forma de escuchar</b> · Preheader: Una mirada al tacto consciente y a la experiencia corporal.</p>
   <div class="mail">
-    <div class="top"><p class="brand">Spazio Bodywork</p><p class="sub">Escuela de masaje californiano</p></div>
+    <div class="head"><img src="img/logo.png" alt="Spazio Bodywork"><span class="wm">Spazio Bodywork®<span>Escuela de masaje californiano</span></span></div>
     <img class="hero" src="img/e2.jpg" alt="Sujati">
     <div class="body">
+      <p class="kick">El enfoque</p>
       <h2>El contacto también puede ser una forma de escuchar</h2>
-      <p class="lead">Hola, [Nombre]:</p>
+      <p class="hi">Hola, [Nombre]:</p>
       <p>En el Masaje Californiano psicosomático, el contacto no consiste solo en realizar una serie de movimientos. También requiere presencia, atención y escucha de lo que sucede durante la sesión.</p>
       <p>Los movimientos largos y fluidos, la respiración y el ritmo de cada persona forman parte de esa experiencia. Aprender a escuchar el cuerpo nos invita a tocar con más conciencia y a acompañar sin imponer una forma única de hacer.</p>
       <p>La conciencia sensorial se cultiva prestando atención a las sensaciones: cómo apoyamos el cuerpo, cómo respiramos y qué percibimos en nuestras manos mientras tocamos. Esa exploración ayuda a desarrollar sensibilidad y a estar más disponibles durante la práctica.</p>
       <p>No se trata de buscar una respuesta concreta ni de interpretar lo que le ocurre a la otra persona. La invitación es a estar presentes, respetar los límites y dejar que el contacto se adapte a cada encuentro.</p>
-      <div class="cta"><a href="#">Descubre más sobre nuestro enfoque</a></div>
-      <div class="firma"><p class="name">Sujati</p><p class="role">Spazio Bodywork®</p></div>
+      <div class="cta"><a href="#">Nuestro enfoque</a></div>
+      <div class="firma"><img src="img/firma.png" alt="Sujati"><p class="role">Spazio Bodywork®</p></div>
     </div>
     <div class="foot">
-      <p><b>Spazio Bodywork</b><br>+34 693 059 088 · www.spaziobodywork.com</p>
+      <p class="soc"><a href="#">Instagram</a>·<a href="#">Facebook</a>·<a href="#">YouTube</a></p>
+      <p><b>Spazio Bodywork®</b> · +34 693 059 088 · www.spaziobodywork.com</p>
       <p>Barcelona · Madrid · Málaga</p>
-      <p>Recibes este correo porque te has suscrito a Spazio Bodywork.<br><a href="#">Darse de baja</a></p>
+      <p>Recibes este correo porque te has suscrito a Spazio Bodywork.<br><a href="#">Darse de baja</a> · <a href="#">Preferencias</a></p>
     </div>
   </div>
 
-  <div class="sep"></div>
-
+  <!-- 3 -->
   <p class="meta"><span class="dia">Día 5</span><b>Correo 3 · cinco días después</b><br>
-    Asunto: <b>Tres maneras de acercarte a Spazio Bodywork®</b><br>
-    Preheader: Conoce qué propuesta puede acompañar mejor tu momento.</p>
+    Asunto: <b>Tres maneras de acercarte a Spazio Bodywork®</b> · Preheader: Conoce qué propuesta puede acompañar mejor tu momento.</p>
   <div class="mail">
-    <div class="top"><p class="brand">Spazio Bodywork</p><p class="sub">Escuela de masaje californiano</p></div>
+    <div class="head"><img src="img/logo.png" alt="Spazio Bodywork"><span class="wm">Spazio Bodywork®<span>Escuela de masaje californiano</span></span></div>
     <img class="hero" src="img/e3.jpg" alt="Sujati">
     <div class="body">
+      <p class="kick">Las propuestas</p>
       <h2>Tres maneras de acercarte</h2>
-      <p class="lead">Hola, [Nombre]:</p>
+      <p class="hi">Hola, [Nombre]:</p>
       <p>Si quieres tener un primer contacto, puedes empezar por un <strong>taller introductorio</strong>, una experiencia breve de aproximadamente tres horas y media.</p>
       <p>La <strong>Inmersión en la esencia Spazio Bodywork®</strong> es un fin de semana completo de dos días y equivale al Módulo I. Puedes vivirla de forma independiente y, después, decidir si quieres continuar con la <strong>Formación Anual</strong>, un recorrido de diez módulos y 160 horas.</p>
       <p>Cada propuesta tiene un ritmo y una profundidad distintos. El taller permite conocer algunas bases en una experiencia breve; la Inmersión ofrece dos días completos de práctica; y la Formación Anual permite volver sobre las herramientas, profundizarlas e integrarlas a lo largo del tiempo.</p>
       <p>Así puedes elegir según el tiempo que tengas y el tipo de experiencia que estés buscando, sin sentir que tienes que comprometerte con todo el recorrido desde el principio.</p>
-      <div class="cta"><a href="#">Consulta las próximas fechas</a></div>
-      <div class="firma"><p class="name">Sujati</p><p class="role">Spazio Bodywork®</p></div>
+      <div class="cta"><a href="#">Próximas fechas</a></div>
+      <div class="firma"><img src="img/firma.png" alt="Sujati"><p class="role">Spazio Bodywork®</p></div>
     </div>
     <div class="foot">
-      <p><b>Spazio Bodywork</b><br>+34 693 059 088 · www.spaziobodywork.com</p>
+      <p class="soc"><a href="#">Instagram</a>·<a href="#">Facebook</a>·<a href="#">YouTube</a></p>
+      <p><b>Spazio Bodywork®</b> · +34 693 059 088 · www.spaziobodywork.com</p>
       <p>Barcelona · Madrid · Málaga</p>
-      <p>Recibes este correo porque te has suscrito a Spazio Bodywork.<br><a href="#">Darse de baja</a></p>
+      <p>Recibes este correo porque te has suscrito a Spazio Bodywork.<br><a href="#">Darse de baja</a> · <a href="#">Preferencias</a></p>
     </div>
   </div>
 
-  <div class="sep"></div>
-
+  <!-- 4 -->
   <p class="meta"><span class="dia">Día 9</span><b>Correo 4 · nueve días después</b><br>
-    Asunto: <b>¿Por dónde empezar?</b><br>
-    Preheader: No hay un único recorrido: depende de lo que quieras explorar.</p>
+    Asunto: <b>¿Por dónde empezar?</b> · Preheader: No hay un único recorrido: depende de lo que quieras explorar.</p>
   <div class="mail">
-    <div class="top"><p class="brand">Spazio Bodywork</p><p class="sub">Escuela de masaje californiano</p></div>
+    <div class="head"><img src="img/logo.png" alt="Spazio Bodywork"><span class="wm">Spazio Bodywork®<span>Escuela de masaje californiano</span></span></div>
     <img class="hero" src="img/e4.jpg" alt="Sujati">
     <div class="body">
+      <p class="kick">Por dónde empezar</p>
       <h2>¿Por dónde empezar?</h2>
-      <p class="lead">Hola, [Nombre]:</p>
+      <p class="hi">Hola, [Nombre]:</p>
       <p>Algunas personas se acercan por primera vez al trabajo corporal; otras ya tienen experiencia y quieren ampliar su manera de tocar y acompañar. Hay propuestas para distintos momentos del recorrido.</p>
       <p>Si quieres probar el enfoque, puedes conocer el taller introductorio o vivir la Inmersión de dos días. Si buscas un proceso más amplio de aprendizaje, puedes explorar la Formación Anual. No tienes que decidirlo todo ahora: puedes empezar por conocer la propuesta que más te interese.</p>
       <p>En el aprendizaje también hay espacio para las preguntas y para avanzar paso a paso. La presencia, el tacto consciente, la respiración y la atención a los límites se van explorando durante la práctica, con tiempo para observar lo que cada persona va descubriendo.</p>
       <p>Si no sabes cuál opción elegir, puedes contarnos qué te gustaría aprender o qué experiencia tienes. Así podremos orientarte con información más cercana a tu interés.</p>
-      <div class="cta"><a href="#">Cuéntanos qué te gustaría explorar</a></div>
-      <div class="firma"><p class="name">Sujati</p><p class="role">Spazio Bodywork®</p></div>
+      <div class="cta"><a href="#">Cuéntanos qué te interesa</a></div>
+      <div class="firma"><img src="img/firma.png" alt="Sujati"><p class="role">Spazio Bodywork®</p></div>
     </div>
     <div class="foot">
-      <p><b>Spazio Bodywork</b><br>+34 693 059 088 · www.spaziobodywork.com</p>
+      <p class="soc"><a href="#">Instagram</a>·<a href="#">Facebook</a>·<a href="#">YouTube</a></p>
+      <p><b>Spazio Bodywork®</b> · +34 693 059 088 · www.spaziobodywork.com</p>
       <p>Barcelona · Madrid · Málaga</p>
-      <p>Recibes este correo porque te has suscrito a Spazio Bodywork.<br><a href="#">Darse de baja</a></p>
+      <p>Recibes este correo porque te has suscrito a Spazio Bodywork.<br><a href="#">Darse de baja</a> · <a href="#">Preferencias</a></p>
     </div>
   </div>
 
-  <div class="sep"></div>
-
+  <!-- 5 -->
   <p class="meta"><span class="dia">Día 14</span><b>Correo 5 · catorce días después</b><br>
-    Asunto: <b>¿Seguimos explorando juntos?</b><br>
-    Preheader: Estamos aquí para ayudarte a encontrar la propuesta que encaja contigo.</p>
+    Asunto: <b>¿Seguimos explorando juntos?</b> · Preheader: Estamos aquí para ayudarte a encontrar la propuesta que encaja contigo.</p>
   <div class="mail">
-    <div class="top"><p class="brand">Spazio Bodywork</p><p class="sub">Escuela de masaje californiano</p></div>
+    <div class="head"><img src="img/logo.png" alt="Spazio Bodywork"><span class="wm">Spazio Bodywork®<span>Escuela de masaje californiano</span></span></div>
     <img class="hero" src="img/e5.jpg" alt="Sujati">
     <div class="body">
+      <p class="kick">Seguimos</p>
       <h2>¿Seguimos explorando juntos?</h2>
-      <p class="lead">Hola, [Nombre]:</p>
+      <p class="hi">Hola, [Nombre]:</p>
       <p>A lo largo de estos correos te hemos compartido algunas claves del Masaje Californiano psicosomático y las distintas formas de acercarte a Spazio Bodywork®.</p>
       <p>Quizá te apetezca comenzar con una experiencia breve, dedicar un fin de semana completo a la Inmersión o conocer el recorrido de la Formación Anual. Cada propuesta puede ser un punto de partida distinto para explorar el trabajo corporal desde la presencia y el contacto consciente.</p>
       <p>Si todavía tienes dudas, está bien tomarte un tiempo para sentir qué necesitas. Puedes preguntar por los contenidos, el formato o las próximas fechas antes de decidir.</p>
       <p>Responde a este correo y cuéntanos qué información necesitas. Estaremos encantados de acompañarte en este primer paso.</p>
       <div class="cta"><a href="#">Responde a este correo</a></div>
-      <div class="firma"><p class="name">Sujati</p><p class="role">Spazio Bodywork®</p></div>
+      <div class="firma"><img src="img/firma.png" alt="Sujati"><p class="role">Spazio Bodywork®</p></div>
     </div>
     <div class="foot">
-      <p><b>Spazio Bodywork</b><br>+34 693 059 088 · www.spaziobodywork.com</p>
+      <p class="soc"><a href="#">Instagram</a>·<a href="#">Facebook</a>·<a href="#">YouTube</a></p>
+      <p><b>Spazio Bodywork®</b> · +34 693 059 088 · www.spaziobodywork.com</p>
       <p>Barcelona · Madrid · Málaga</p>
-      <p>Recibes este correo porque te has suscrito a Spazio Bodywork.<br><a href="#">Darse de baja</a></p>
+      <p>Recibes este correo porque te has suscrito a Spazio Bodywork.<br><a href="#">Darse de baja</a> · <a href="#">Preferencias</a></p>
     </div>
   </div>
 
