@@ -18,13 +18,13 @@
   .top{height:6px;background:var(--gold)}
   .head{padding:26px 30px 14px;text-align:center}
   .head img{width:64px;display:inline-block}
-  .head p{margin:10px 0 0;font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-d)}
+  .head p{margin:10px 0 0;font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:#7E6330}
   .hero{margin:0}
   .hero img{width:100%;display:block;height:330px;object-fit:cover;object-position:50% 22%}
-  .tree{text-align:center;padding:6px 0 0;margin-top:-52px;position:relative;z-index:2}
-  .tree svg{width:150px;height:auto;display:inline-block;filter:drop-shadow(0 6px 10px rgba(154,123,66,.18))}
+  .tree{text-align:center;padding:6px 0 0;margin-top:-64px;position:relative;z-index:2}
+  .tree svg{width:186px;height:auto;display:inline-block;filter:drop-shadow(0 8px 14px rgba(154,123,66,.22))}
   .body{padding:8px 34px 6px}
-  .kicker{font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-d);text-align:center;margin:6px 0 10px}
+  .kicker{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:#7E6330;text-align:center;margin:6px 0 12px}
   h1{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:31px;line-height:1.22;text-align:center;margin:0 0 10px;color:#3A322A}
   .rule{width:46px;height:1px;background:var(--gold);margin:18px auto 26px}
   p{margin:0 0 18px;font-size:15.5px;color:var(--ink)}
@@ -48,8 +48,6 @@
 </head>
 <body>
 <div class="wrap">
-  <p class="ctrl">Propuesta de diseño · todo dorado, sin verde, sin estrellas, sin línea vertical · fotos reales</p>
-
   <div class="mail">
     <div class="top"></div>
 
@@ -61,22 +59,19 @@
     <div class="hero"><img src="img/e1.jpg" alt="Sujati"></div>
 
     <div class="tree">
-      <svg viewBox="0 0 120 150" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <g fill="none" stroke="#B9975B" stroke-width="1.4" stroke-linecap="round">
-          <path d="M60 22 L60 118"/>
-          <path d="M60 118 L44 132 M60 118 L76 132"/>
-          <path d="M60 44 C46 40 36 46 30 56 M60 44 C74 40 84 46 90 56"/>
-          <path d="M60 62 C44 58 30 64 24 76 M60 62 C76 58 90 64 96 76"/>
-          <path d="M60 80 C44 78 28 84 22 96 M60 80 C76 78 92 84 98 96"/>
-          <path d="M60 96 C48 94 36 98 30 108 M60 96 C72 94 84 98 90 108"/>
-          <circle cx="30" cy="56" r="2" fill="#B9975B" stroke="none"/>
-          <circle cx="90" cy="56" r="2" fill="#B9975B" stroke="none"/>
-          <circle cx="24" cy="76" r="2" fill="#B9975B" stroke="none"/>
-          <circle cx="96" cy="76" r="2" fill="#B9975B" stroke="none"/>
-          <circle cx="22" cy="96" r="2" fill="#B9975B" stroke="none"/>
-          <circle cx="98" cy="96" r="2" fill="#B9975B" stroke="none"/>
-          <circle cx="60" cy="18" r="2.4" fill="#B9975B" stroke="none"/>
+      <svg viewBox="0 0 160 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <g fill="none" stroke="#A98545" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <!-- tronco -->
+          <path d="M80 168 L80 186"/>
+          <!-- copa: cinco pisos -->
+          <path d="M80 18 L62 62 L98 62 Z"/>
+          <path d="M80 44 L54 94 L106 94 Z"/>
+          <path d="M80 72 L46 126 L114 126 Z"/>
+          <path d="M80 100 L38 158 L122 158 Z"/>
+          <!-- ramas que se abren -->
+          <path d="M62 62 L54 94 M98 62 L106 94 M54 94 L46 126 M106 94 L114 126 M46 126 L38 158 M114 126 L122 158"/>
         </g>
+        <circle cx="80" cy="14" r="3.2" fill="#A98545"/>
       </svg>
     </div>
 
@@ -119,6 +114,8 @@
       <p style="margin-top:10px"><a href="#">Cancelar suscripción</a> · <a href="https://spaziobodywork.com/politicas-de-privacidad/">Privacidad</a></p>
     </div>
   </div>
+
+  <p class="ctrl" style="margin-top:22px">Propuesta de diseño · todo dorado, sin verde, sin estrellas, sin línea vertical, con fotos reales</p>
 </div>
 </body>
 </html>
