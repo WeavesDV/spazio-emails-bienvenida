@@ -15,7 +15,7 @@
   h1{font-family:Georgia,serif;font-weight:400;font-size:30px;margin:0 0 6px}
   h2{font-family:Georgia,serif;font-weight:400;font-size:22px;margin:34px 0 12px;padding-top:20px;border-top:1px solid var(--line)}
   h2:first-of-type{border:0;padding-top:0;margin-top:0}
-  h3{font-size:13.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--plum);margin:24px 0 6px}
+  h3{font-size:13.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--plum);margin:26px 0 8px}
   p,li{font-size:15px}
   ul,ol{padding-left:20px}
   li{margin-bottom:6px}
@@ -23,8 +23,6 @@
   .muted{color:#8a818c;font-size:13px}
   .box{background:var(--pale);border-left:3px solid var(--plum);padding:16px 18px;margin:16px 0;font-size:14.5px}
   .tag{display:inline-block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--plum);padding:3px 8px;margin-right:6px}
-  .tag.reel{background:#7d7180}
-  .tag.carr{background:#a9a0ab}
   table{width:100%;border-collapse:collapse;margin:14px 0 6px;font-size:13.5px}
   th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
   th{background:var(--pale2);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#6d6370}
@@ -36,21 +34,16 @@
   .flow .step:before{content:"";position:absolute;left:-6px;top:17px;width:10px;height:10px;background:var(--plum);border-radius:50%}
   .flow .step b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--plum-dk);margin-bottom:2px}
   .flow .step span{font-size:14px;display:block;color:#3f3944}
-  .pieza{border-left:3px solid var(--plum);padding:2px 0 2px 14px;margin:18px 0}
-  .pieza h4{margin:0 0 4px;font-size:15px;font-family:Georgia,serif;font-weight:400}
-  .pieza .h{font-style:italic;color:#5c5560;font-size:14px;margin:0 0 6px}
-  .pieza .cap{font-size:13.5px;background:var(--pale2);padding:10px 12px;margin:8px 0 0}
-  .pieza .cap b{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--plum);display:block;margin-bottom:4px}
-  .semana{background:var(--pale2);padding:8px 12px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#6d6370;margin:26px 0 8px}
-  .opts{background:var(--pale2);padding:14px 20px;margin:14px 0}
+  .idea{border-left:3px solid var(--plum);padding:2px 0 2px 14px;margin:20px 0}
+  .idea h4{margin:0 0 4px;font-size:15.5px;font-family:Georgia,serif;font-weight:400}
+  .idea p{margin:0 0 6px;font-size:14px;color:#5c5560}
+  .idea .why{font-size:13.5px;background:var(--pale2);padding:9px 12px;margin:8px 0 0}
+  .idea .why b{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--plum);display:block;margin-bottom:3px}
   ul.check{list-style:none;padding-left:0;margin:10px 0 4px}
   ul.check li{position:relative;padding-left:26px;margin-bottom:9px}
   ul.check li:before{content:"✓";position:absolute;left:0;top:0;color:var(--plum-dk);font-weight:bold}
   .dl{display:inline-block;margin-top:10px;background:var(--plum-dk);color:#fff;text-decoration:none;font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:12px 22px}
-  .dl:hover{background:#6b6070}
-  .opts ol{margin:0;padding-left:18px}
-  .opts li{margin-bottom:8px;font-size:14.5px}
-  @media (max-width:560px){ .card{padding:24px 20px} .cta-top a{display:block;width:100%;text-align:center;margin:0 0 10px} }
+  @media (max-width:560px){ .card{padding:24px 20px} .cta-top a{display:block;width:100%;text-align:center;margin:0 0 10px} table{font-size:12.5px} }
 </style>
 </head>
 <body>
@@ -59,211 +52,140 @@
 <div class="card">
   <p class="kick">Spazio Bodywork® · Instagram y Facebook</p>
   <h1>De las redes sociales al correo</h1>
-  <p class="lead">Cómo convertir el interés que despiertan los contenidos de Sujati en suscripciones: un motivo concreto para dejar el correo y una comunicación útil después.</p>
-  <p class="muted">Cuatro semanas de contenido, una guía de regalo, una página de suscripción y cuatro métricas. Hecho para una persona que graba, publica y contesta: Sujati.</p>
+  <p class="lead">Qué hacer cada semana en redes para que alguien deje su correo y reciba la guía. Solo la mecánica: qué se publica, dónde va la invitación y qué se hace en las historias.</p>
   <p class="cta-top"><a href="index.html">Ver los cinco correos</a><a class="ghost" href="estrategia.html">Ver la estrategia del email</a></p>
 </div>
 
 <div class="card">
-  <h2>1. El recorrido completo</h2>
-  <p>Cada paso conduce al siguiente: el contenido despierta interés, la invitación ofrece algo concreto y el correo mantiene el vínculo. Si falta uno, el resto se queda a medias.</p>
+  <h2>1. El recorrido</h2>
+  <p>Tres piezas encadenadas. Si falta una, lo demás no ocurre.</p>
   <div class="flow">
-    <div class="step"><b>1 · Contenido en redes</b><span>Carruseles, reels e historias con ideas útiles: presencia, tacto consciente, respiración, hara, ritmos.</span></div>
-    <div class="step"><b>2 · La invitación</b><span>Una guía breve de regalo. Se dice qué es y qué no es, sin prometer resultados.</span></div>
-    <div class="step"><b>3 · El enlace</b><span>Bio, historia destacada o sticker. Siempre al mismo sitio.</span></div>
-    <div class="step"><b>4 · La página de suscripción</b><span>Explica qué recibe, pide dos datos y el consentimiento.</span></div>
-    <div class="step"><b>5 · La bienvenida</b><span>Entrega la guía por correo y da la bienvenida con nombre.</span></div>
-    <div class="step"><b>6 · Los cinco correos</b><span>Catorce días para entender el recorrido y decidir con calma.</span></div>
-    <div class="step"><b>7 · La relación continua</b><span>Novedades y próximas actividades. Sin prisa y sin ruido.</span></div>
+    <div class="step"><b>1 · El perfil</b><span>La bio dice qué se lleva quien deja el correo, y el enlace va a la página de suscripción.</span></div>
+    <div class="step"><b>2 · La página</b><span>Una sola página, un titular, nombre y correo. La guía se envía por correo, no se descarga ahí.</span></div>
+    <div class="step"><b>3 · La secuencia</b><span>El correo 1 entrega la guía; los otros cuatro acompañan catorce días.</span></div>
   </div>
-  <p class="muted">El paso 4 es el que hoy no existe en la web. Sin él, todo lo anterior se queda en alcance.</p>
+  <p class="muted">El paso 2 es el que hoy no existe en la web. Sin él no hay nada que medir.</p>
 </div>
 
 <div class="card">
-  <h2>2. El regalo: una guía con sentido</h2>
-  <p>No un PDF genérico de «masaje para principiantes», que se encuentra en cualquier sitio. Algo que solo puede escribir ella y que se use de verdad:</p>
-  <p><strong>«Cinco claves para cultivar la conciencia sensorial en el masaje»</strong>, sacada de sus propios artículos y de lo que enseña en el aula.</p>
-  <ul>
-    <li><strong>01 · La presencia antes del contacto.</strong> Los primeros segundos deciden el resto.</li>
-    <li><strong>02 · El tacto que escucha: peso, no fuerza.</strong> Por qué apretar produce defensa.</li>
-    <li><strong>03 · La respiración como guía.</strong> Dónde se abre el cuerpo y dónde se cierra.</li>
-    <li><strong>04 · El hara: tocar desde el centro.</strong> Estabilidad, y una espalda que no se resiente.</li>
-    <li><strong>05 · El ritmo y el silencio.</strong> El tempo del otro y el cierre de la sesión.</li>
-  </ul>
-  <p>Cada clave lleva un ejercicio de dos minutos para probar esa misma semana, así que la guía se usa, no se archiva. Ocho páginas, diseño de la escuela y firma de Sujati.</p>
-  <div class="box"><strong>La guía, en PDF:</strong> <a class="dl" href="guia/cinco-claves.pdf">Descargar la guía (8 páginas)</a></div>
-  <p class="muted">Se entrega siempre, se abra o no el correo, y no se pide nada más que el correo electrónico.</p>
-</div>
-
-<div class="card">
-  <h2>3. La bio: qué recibe, no qué vende</h2>
-  <p>Quien entra al perfil decide en tres segundos. La bio tiene un solo trabajo: decir qué se lleva la persona si deja el correo. Cinco formas de decirlo, de la más directa a la más suave:</p>
-  <div class="opts"><ol>
-    <li>Un regalo para ti: descarga nuestra guía gratuita.</li>
-    <li>Descubre el tacto consciente. Recibe nuestra guía.</li>
-    <li>Una guía para acercarte al masaje consciente.</li>
-    <li>Explora el trabajo corporal consciente. Cinco claves gratis.</li>
-    <li>Ideas y novedades de Spazio Bodywork® en tu correo.</li>
-  </ol></div>
-  <h3>Cuál va en cada red</h3>
+  <h2>2. El regalo y la bio</h2>
+  <p>El regalo es la guía en PDF de cinco claves, con un ejercicio de dos minutos por clave. Lo que hay que decir no es qué contiene, sino qué se lleva la persona: una forma de mirar el cuerpo y el contacto.</p>
+  <h3>La bio, por red</h3>
   <table>
-    <tr><th>Red</th><th>Bio que se pone</th><th>Por qué esa</th></tr>
-    <tr><td><strong>Instagram</strong></td><td>«Un regalo para ti: descarga nuestra guía gratuita.»</td><td>Es donde el «regalo» funciona mejor y donde entra más gente nueva.</td></tr>
-    <tr><td><strong>Facebook</strong></td><td>«Ideas y novedades de Spazio Bodywork® en tu correo.»</td><td>Audiencia de más edad, que responde mejor a «ideas y novedades» que a «descarga».</td></tr>
+    <tr><th>Red</th><th>Qué dice</th><th>Por qué</th></tr>
+    <tr><td><strong>Instagram</strong></td><td>«Un regalo para ti: descarga nuestra guía gratuita.»</td><td>Es donde el regalo funciona mejor y donde entra gente nueva.</td></tr>
+    <tr><td><strong>Facebook</strong></td><td>«Ideas y novedades de Spazio Bodywork® en tu correo.»</td><td>Audiencia mayor: responde mejor a «ideas» que a «descarga».</td></tr>
   </table>
-
-  <h3>Tres cosas más, siempre</h3>
+  <h3>Cuatro cosas fijas</h3>
   <ul class="check">
     <li>El enlace de la bio va a la <strong>página de suscripción</strong>, nunca a la home.</li>
     <li>Una <strong>publicación fija</strong> en el feed explicando qué es la guía.</li>
-    <li>Un <strong>destacado</strong> con el nombre <em>Empieza aquí</em>.</li>
+    <li>Un <strong>destacado</strong> llamado <em>Empieza aquí</em> con las historias de la guía.</li>
+    <li>El <strong>WhatsApp</strong> a mano, por si el correo cae en spam.</li>
   </ul>
 </div>
 
 <div class="card">
-  <h2>4. La página de suscripción</h2>
-  <p>Una sola página en spaziobodywork.com, sin menú, con una promesa y un formulario. Su único trabajo es cambiar un correo por la guía y por los cinco correos que vienen detrás.</p>
-  <h3>Qué dice el titular</h3>
-  <p>«Cinco claves para cultivar la conciencia sensorial en el masaje. Te las enviamos gratis.»</p>
-  <h3>Qué pide</h3>
-  <ul>
-    <li><strong>Nombre y correo.</strong> Nada más: cada campo extra cuesta suscripciones, y el teléfono aquí no sirve.</li>
-    <li><strong>Casilla de consentimiento</strong> con enlace a la política de privacidad, separada de las condiciones y sin premarcar.</li>
-    <li><strong>Pregunta de interés, opcional:</strong> «¿Qué te llama más? Taller · Inmersión · Formación Anual · Todavía no lo sé». No bloquea la suscripción y sirve para adaptar los correos.</li>
-  </ul>
-  <h3>Qué pasa después</h3>
-  <p><strong>La guía no se descarga en la página: se entrega solo por correo.</strong> Al enviar el formulario, la persona lee en la propia página que el regalo le llega a su correo en unos minutos, y ahí mismo arranca el correo 1, que es el que la lleva. Si viene de la charla o del taller, se etiqueta para no mandarle lo que ya sabe.</p>
-  <p class="muted">Si el correo tarda o cae en spam, en la página queda una línea con el WhatsApp para pedirla. Así nadie se queda sin su regalo por un filtro.</p>
-</div>
-
-<div class="card">
-  <h2>5. De dónde sale el contenido</h2>
-  <p>Cinco temas que se alternan. Salen de sus artículos y de su manera de trabajar, así que no hay que inventar nada:</p>
-  <table>
-    <tr><th>Tema</th><th>Qué se cuenta</th><th>Por qué funciona</th></tr>
-    <tr><td><strong>Contenido de valor</strong></td><td>Presencia, tacto consciente, respiración, hara, ritmos y escucha corporal.</td><td>Es su terreno y no se parece a lo que publica el resto.</td></tr>
-    <tr><td><strong>La voz de Sujati</strong></td><td>Su recorrido, lo que ha aprendido, su mirada sobre el trabajo corporal.</td><td>Una escuela se elige por quien la dirige.</td></tr>
-    <tr><td><strong>La experiencia de aprender</strong></td><td>Prácticas, dudas frecuentes, el valor de dar y de recibir.</td><td>Quita el miedo que frena la suscripción.</td></tr>
-    <tr><td><strong>Orientación</strong></td><td>A quién le sirve cada propuesta y qué formato tiene: taller de 3,5 h, Inmersión de dos días, Formación Anual de diez módulos.</td><td>La gente no compra lo que no sabe imaginar.</td></tr>
-    <tr><td><strong>Invitaciones</strong></td><td>Fechas confirmadas de charlas, talleres, Inmersiones y Formación Anual.</td><td>Es lo que convierte el interés en una conversación.</td></tr>
-  </table>
-  <p class="muted">Regla: nada de frases motivacionales sueltas. Cada pieza da un dato, una escena o una opinión. Si no tiene ninguna de las tres, no se publica.</p>
-</div>
-
-<div class="card">
-  <h2>6. El ritmo semanal</h2>
-  <p>Dos publicaciones a la semana e historias varios días. Es lo que se sostiene con una persona grabando y publicando, y basta para que la cuenta no parezca abandonada.</p>
+  <h2>3. El ritmo de la semana</h2>
+  <p>Dos publicaciones y las historias del día. Es lo que se sostiene con una persona grabando y publicando, y basta para que la cuenta esté viva.</p>
   <table>
     <tr><th>Cuándo</th><th>Qué se publica</th><th>Trabajo real</th></tr>
-    <tr><td>Martes</td><td><span class="tag carr">Carrusel</span> una idea concreta de sus artículos, 5-7 tarjetas</td><td>45 minutos con las fotos que ya hay</td></tr>
-    <tr><td>Jueves</td><td><span class="tag reel">Reel</span> reflexión breve de Sujati o escena de práctica, 20-30 s</td><td>La única grabación de la semana</td></tr>
-    <tr><td>Historias</td><td>Pregunta, encuesta o caja de dudas. El enlace cuando tenga sentido.</td><td>5 minutos al día</td></tr>
-    <tr><td>Cada semana</td><td>Una historia que explica qué recibe quien se suscribe</td><td>La misma invitación, contada de otra manera</td></tr>
+    <tr><td>Martes</td><td><span class="tag">Carrusel</span> una idea, 5-7 tarjetas</td><td>45 min con lo que ya hay</td></tr>
+    <tr><td>Jueves</td><td><span class="tag">Reel</span> Sujati habla a cámara, 20-30 s</td><td>La única grabación de la semana</td></tr>
+    <tr><td>Cada día</td><td>Historias: dos o tres, una con interacción</td><td>5 min</td></tr>
+    <tr><td>Cada semana</td><td>Una historia que explica qué recibe quien se suscribe</td><td>La misma invitación, contada de otra forma</td></tr>
   </table>
-  <p class="muted">Facebook recibe lo mismo, con el texto algo más largo y el enlace en el propio post. No se abre TikTok ni YouTube por ahora: dos redes bien hechas rinden más que cuatro a medias.</p>
+  <p class="muted">Facebook recibe lo mismo, con el texto algo más largo y el enlace en el post. No se abre TikTok ni YouTube: dos redes bien hechas rinden más que cuatro a medias.</p>
 </div>
 
 <div class="card">
-  <h2>7. Cuatro semanas, ocho piezas</h2>
-  <p>Del 11 de enero al 7 de febrero de 2027, encadenadas a lo que ya hay: la charla del 22 de enero, el taller del 23 y Madrid el 6 de febrero. Si se quiere arrancar en diciembre, las semanas 1 y 3 son atemporales y se pueden publicar tal cual.</p>
+  <h2>4. Historias: cómo conseguir interacción</h2>
+  <p>Las historias son donde la gente responde, mucho más que el feed. La regla es una sola: <strong>cada historia pide algo pequeño y fácil</strong>. Estas son las que funcionan, ordenadas por lo que consiguen.</p>
 
-  <p class="semana">Semana 1 · 11-17 enero · el tacto</p>
+  <h3>Para que respondan con un toque</h3>
 
-  <div class="pieza">
-    <p><span class="tag carr">Carrusel</span> martes 12</p>
-    <h4>Cinco cosas que no salen en ningún temario</h4>
-    <p class="h">Portada: «5 cosas que no salen en ningún temario.»</p>
-    <p class="muted">Una por tarjeta: esperar antes de tocar · sostener el silencio · notar dónde se queda el aire del otro · parar antes de cansarte · pedir permiso con la mirada. Última tarjeta: la guía y el enlace en la bio.</p>
-    <p class="cap"><b>Texto</b> Ninguna de estas cinco sale en un índice, y son las que hacen que un masaje sea un masaje. Las he reunido en una guía breve: cinco claves, cinco ejercicios de dos minutos. Está en el enlace de la bio.</p>
+  <div class="idea">
+    <h4>Encuesta de dos opciones</h4>
+    <p>«¿Masaje con música o en silencio?» «¿Mañana o tarde?» «¿Te cuesta más dar o recibir?»</p>
+    <div class="why"><b>Por qué funciona</b>Es un toque, sin escribir. Da datos reales para elegir horarios y para saber qué le pesa a la gente.</div>
   </div>
 
-  <div class="pieza">
-    <p><span class="tag reel">Reel</span> jueves 14</p>
-    <h4>Un masaje no empieza en la camilla</h4>
-    <p class="h">Gancho: «Un masaje no empieza en la camilla.»</p>
-    <p class="muted">0-3 s: a cámara, sin música. 3-12 s: «Empieza cuando la otra persona entra por la puerta y tú dejas lo que estabas pensando.» 12-22 s: las tres cosas que hace antes de tocar. Cierre: «Lo cuento en la guía. Enlace en la bio.»</p>
-    <p class="cap"><b>Texto</b> Antes de la primera mano hay tres cosas que no se ven y que deciden todo el masaje. Las cuento en el vídeo y, con más calma, en la guía gratuita de la bio.</p>
+  <div class="idea">
+    <h4>El deslizador de emoji</h4>
+    <p>«¿Cómo llegas hoy al cuerpo?» con el emoji que se arrastra de cansado a despierto.</p>
+    <div class="why"><b>Por qué funciona</b>Mide temperatura en dos segundos y casi nadie se resiste a moverse el dedo.</div>
   </div>
 
-  <p class="semana">Semana 2 · 18-24 enero · la charla</p>
-
-  <div class="pieza">
-    <p><span class="tag carr">Carrusel</span> martes 19</p>
-    <h4>Qué pasa el jueves 22</h4>
-    <p class="h">Portada: «Qué pasa el jueves 22.»</p>
-    <p class="muted">Dónde es y cómo llegar · qué se hace (una práctica corta, una conversación, preguntas) · a quién le sirve · qué no es (no es una clase, no hace falta experiencia) · cómo apuntarse. Jueves 22, 18:30, C/ Viladomat 152.</p>
-    <p class="cap"><b>Texto</b> No es una clase ni una masterclass. Es una tarde para escuchar y preguntar. Jueves 22 de enero, 18:30, Barcelona. Si no puedes venir, empieza por la guía de la bio.</p>
+  <div class="idea">
+    <h4>Esto o aquello</h4>
+    <p>Dos fotos de su propio archivo, una encima de otra, y que elijan.</p>
+    <div class="why"><b>Por qué funciona</b>Comparar es la decisión más barata que existe. Sirve para elegir portadas y para saber qué imagen representa mejor la escuela.</div>
   </div>
 
-  <div class="pieza">
-    <p><span class="tag reel">Reel</span> jueves 21</p>
-    <h4>Si buscas técnicas, esta escuela no es para ti</h4>
-    <p class="h">Gancho: «Si buscas técnicas, esta escuela no es para ti.»</p>
-    <p class="muted">0-3 s a cámara. 3-15 s: «Aquí no aprendes veinte maniobras. Aprendes a estar con alguien sin prisa, y eso no se aprende mirando un vídeo.» 15-25 s: qué se llevan quienes salen. Cierre: «Mañana lo cuento en persona.»</p>
-    <p class="cap"><b>Texto</b> Mañana, jueves 22, a las 18:30, charla abierta en Barcelona. Entrada libre, plazas limitadas. Y si no puedes, la guía de la bio es el mejor sitio para empezar.</p>
+  <h3>Para que escriban</h3>
+
+  <div class="idea">
+    <h4>Caja de preguntas con una pregunta concreta</h4>
+    <p>No «pregúntame lo que quieras», sino «¿qué te da miedo del primer masaje?» o «¿qué no te atreves a preguntar en clase?».</p>
+    <div class="why"><b>Por qué funciona</b>La pregunta cerrada da respuestas utilizables. Las respuestas son material para el feed, para los correos y para la guía del mes siguiente. Se guardan.</div>
   </div>
 
-  <p class="semana">Semana 3 · 25-31 enero · después de la charla</p>
-
-  <div class="pieza">
-    <p><span class="tag carr">Carrusel</span> martes 26</p>
-    <h4>Taller, Inmersión o Formación Anual</h4>
-    <p class="h">Portada: «Tres puertas. Elige la tuya.»</p>
-    <p class="muted">Una tarjeta por opción con lo que dura, lo que se lleva y para quién es: taller de 3,5 h para probar; Inmersión de dos días para empezar en serio; Formación Anual de diez módulos para dedicarse. Última: «Si sigues dudando, escríbenos.»</p>
-    <p class="cap"><b>Texto</b> No hay una opción mejor. Hay una que encaja con el momento en el que estás. Si no lo tienes claro, pregúntanos por WhatsApp y te lo decimos sin vender nada.</p>
+  <div class="idea">
+    <h4>Completa la frase</h4>
+    <p>«Cuando alguien me toca sin prisa, yo…» con el sticker de preguntas.</p>
+    <div class="why"><b>Por qué funciona</b>Media frase ya está puesta: es más fácil terminar que empezar. Y lo que escriben se puede compartir después (con permiso).</div>
   </div>
 
-  <div class="pieza">
-    <p><span class="tag reel">Reel</span> jueves 28</p>
-    <h4>Lo que pasa cuando alguien te toca sin prisa</h4>
-    <p class="h">Gancho: «Nadie te había tocado así.»</p>
-    <p class="muted">Grabado el fin de semana de la charla: manos, grupo, algún gesto de después. Voz en off con una sola idea: el cuerpo reconoce la diferencia entre un masaje hecho con prisa y uno hecho con tiempo. Cierre: «La guía de la bio es el mejor sitio para empezar.»</p>
-    <p class="cap"><b>Texto</b> Lo que más nos dicen al terminar un fin de semana no es «qué bien masajeas». Es «no sabía que se podía estar así».</p>
+  <div class="idea">
+    <h4>Una duda, una respuesta</h4>
+    <p>Se elige una pregunta recibida y Sujati la contesta en una historia, hablando a cámara o en audio.</p>
+    <div class="why"><b>Por qué funciona</b>Convierte cada duda en una pieza, y la voz de Sujati convierte más que cualquier texto. Se puede hacer serie fija: una cada semana.</div>
   </div>
 
-  <p class="semana">Semana 4 · 1-7 febrero · decidir</p>
+  <h3>Para que se muevan a la guía</h3>
 
-  <div class="pieza">
-    <p><span class="tag carr">Carrusel</span> martes 2</p>
-    <h4>Cómo es un fin de semana de Inmersión</h4>
-    <p class="h">Portada: «Dos días, hora a hora.»</p>
-    <p class="muted">10:00 llegada y círculo · 10:30 primera práctica · 13:30 comida · 15:30 segunda práctica · 18:00 cierre. Igual el domingo. Y qué se siente al salir el domingo por la tarde.</p>
-    <p class="cap"><b>Texto</b> Dos días dan para mucho más de lo que parece. Este es el horario real, sin adornos.</p>
+  <div class="idea">
+    <h4>El sticker de enlace, una de cada cinco historias</h4>
+    <p>Nunca en todas. Se cuenta algo que la guía resuelve y se pone el enlace en esa misma historia.</p>
+    <div class="why"><b>Por qué funciona</b>Si el enlace está siempre, nadie lo toca. Si aparece cuando hay un motivo, sí.</div>
   </div>
 
-  <div class="pieza">
-    <p><span class="tag reel">Reel</span> jueves 4</p>
-    <h4>No has tocado a nadie nunca. Da igual</h4>
-    <p class="h">Gancho: «No has tocado a nadie nunca. Da igual.»</p>
-    <p class="muted">0-3 s a cámara. 3-18 s: qué se aprende primero (apoyar, esperar, escuchar) y qué no hace falta traer (ni fuerza, ni anatomía, ni un don). 18-25 s: «Se empieza por el taller o por la Inmersión. Ni siquiera tienes que decidir hoy.»</p>
-    <p class="cap"><b>Texto</b> La duda número uno, y la respuesta es la misma desde hace veinte años: se aprende haciendo, con alguien al lado. Madrid, 6 y 7 de febrero, quedan pocas plazas.</p>
+  <div class="idea">
+    <h4>El reto de dos minutos</h4>
+    <p>Se propone uno de los ejercicios de la guía en una historia y se pide un sticker de «lo hice» al terminar.</p>
+    <div class="why"><b>Por qué funciona</b>Demuestra que la guía se usa, no se archiva. Quien lo hace ya sabe que lo que viene después le sirve.</div>
   </div>
 
-  <div class="box">Ninguna de las ocho piezas dice «compra». Seis llevan a la guía y a los correos, una a la charla del 22 y una al WhatsApp. La venta la hace la secuencia, que para eso está.</div>
+  <div class="idea">
+    <h4>Cuenta atrás para la charla o el taller</h4>
+    <p>El sticker de cuenta atrás con la fecha, y una historia cada día de la última semana.</p>
+    <div class="why"><b>Por qué funciona</b>Crea un momento y da una razón para volver al perfil. Después del evento queda el destacado con lo que pasó.</div>
+  </div>
+
+  <div class="box"><strong>Tres reglas para las historias.</strong> Una sola pregunta por historia, para no dividir las respuestas. Se contesta cada respuesta en el día, con nombre. Y todo lo que respondan se guarda: es el material de las siguientes publicaciones.</div>
 </div>
 
 <div class="card">
-  <h2>8. Las cuatro reglas que hacen que esto convierta</h2>
+  <h2>5. Las cuatro reglas que hacen que esto convierta</h2>
   <ol>
-    <li><strong>La bio ofrece algo, no anuncia plazas.</strong> «Cinco claves gratis» abre la puerta; «plazas abiertas» la cierra. El enlace va siempre a la página de suscripción.</li>
-    <li><strong>Una llamada a la acción por pieza.</strong> Si el reel pide comentar, guardar y suscribirse, no se hace ninguna de las tres. Se elige una y se dice al final.</li>
-    <li><strong>Contestar en el día.</strong> Cada comentario y cada mensaje, en menos de 24 horas y con nombre. La mitad de las suscripciones de una escuela así empiezan con una pregunta contestada.</li>
-    <li><strong>Cuatro destacados que sostienen la decisión:</strong> <em>Empieza aquí</em>, <em>La escuela</em>, <em>Alumnas</em>, <em>Fechas</em>. Quien llega nuevo mira los destacados antes que el feed.</li>
+    <li><strong>La bio ofrece algo, no anuncia plazas.</strong> «Cinco claves gratis» abre la puerta; «plazas abiertas» la cierra.</li>
+    <li><strong>Una llamada a la acción por pieza.</strong> Si se pide comentar, guardar y suscribirse, no se hace ninguna.</li>
+    <li><strong>Contestar en el día.</strong> Cada comentario y cada mensaje, en menos de 24 h y con nombre.</li>
+    <li><strong>Cuatro destacados:</strong> <em>Empieza aquí</em>, <em>La escuela</em>, <em>Alumnas</em>, <em>Fechas</em>.</li>
   </ol>
-  <div class="box"><strong>El tono también vende.</strong> Se invita con calidez y sin presión. En todo lo que toque salud, sistema nervioso o trauma se habla con rigor y sin promesas de resultados clínicos: ni «cura», ni «elimina el dolor», ni «garantizado». Y ninguna persona aparece en una pieza sin su permiso.</div>
+  <div class="box"><strong>El tono también vende.</strong> Se invita con calidez y sin presión. En salud, sistema nervioso o trauma: ni «cura», ni «elimina el dolor», ni «garantizado». Ninguna persona aparece sin su permiso.</div>
 </div>
 
 <div class="card">
-  <h2>9. Qué se mide, cada mes</h2>
+  <h2>6. Qué se mide, cada mes</h2>
   <table>
     <tr><th>Métrica</th><th>Dónde</th><th>Si no se mueve</th></tr>
-    <tr><td><strong>Suscripciones</strong></td><td>Zoho, altas nuevas del mes</td><td>El problema está en la página: revisar el titular y quitar campos del formulario.</td></tr>
-    <tr><td><strong>Visitas al perfil</strong></td><td>Estadísticas de Instagram</td><td>El contenido atrae pero no lleva a ningún sitio: falta la invitación explícita.</td></tr>
-    <tr><td><strong>Clics en el enlace</strong></td><td>Estadísticas del perfil y del post</td><td>La bio no promete nada concreto, o el enlace no se ve.</td></tr>
-    <tr><td><strong>Respuestas y preguntas</strong></td><td>A mano, cada semana</td><td>El tema no toca: volver a «tacto consciente», que es el que abre conversación.</td></tr>
+    <tr><td><strong>Suscripciones</strong></td><td>Zoho, altas del mes</td><td>El problema está en la página: revisar el titular y quitar campos.</td></tr>
+    <tr><td><strong>Visitas al perfil</strong></td><td>Estadísticas de Instagram</td><td>El contenido atrae pero no lleva a ningún sitio: falta la invitación.</td></tr>
+    <tr><td><strong>Clics en el enlace</strong></td><td>Estadísticas del perfil</td><td>La bio no promete nada concreto, o el enlace no se ve.</td></tr>
+    <tr><td><strong>Respuestas en historias</strong></td><td>Bandeja de Instagram</td><td>Las preguntas no tocan: volver al tacto consciente, que es lo que abre conversación.</td></tr>
   </table>
-  <p>Revisión mensual, no semanal. Se queda lo que trae suscripciones, se corta lo que solo trae likes, y no se cambia nada antes de ocho piezas publicadas: con tres no hay dato, hay impresión.</p>
-  <p class="muted">Los temas que más preguntas generen se convierten en los siguientes correos de la lista. La secuencia no es fija: se alimenta de lo que la audiencia pregunta.</p>
+  <p class="muted">Revisión mensual. Se queda lo que trae suscripciones y se corta lo que solo trae likes. No se cambia nada antes de ocho publicaciones: con tres no hay dato, hay impresión.</p>
 </div>
 
 <p class="muted" style="text-align:center;margin-top:26px">Documento de trabajo · Weaves para Spazio Bodywork®</p>
