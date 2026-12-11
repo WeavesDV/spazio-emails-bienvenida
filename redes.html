@@ -39,6 +39,9 @@
   .idea p{margin:0 0 6px;font-size:14px;color:#5c5560}
   .idea .why{font-size:13.5px;background:var(--pale2);padding:9px 12px;margin:8px 0 0}
   .idea .why b{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--plum);display:block;margin-bottom:3px}
+  .idea .cta{margin:10px 0 0;font-size:13.5px;background:#fff;border:1px dashed var(--plum);padding:10px 12px}
+  .idea .cta b{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--plum-dk);display:block;margin-bottom:3px}
+  .idea .cta a{color:var(--plum-dk);font-weight:600;text-decoration:none;border-bottom:1px solid var(--plum)}
   ul.check{list-style:none;padding-left:0;margin:10px 0 4px}
   ul.check li{position:relative;padding-left:26px;margin-bottom:9px}
   ul.check li:before{content:"✓";position:absolute;left:0;top:0;color:var(--plum-dk);font-weight:bold}
@@ -118,18 +121,21 @@
     <h4>Encuesta de dos opciones</h4>
     <p>«¿Masaje con música o en silencio?» «¿Mañana o tarde?» «¿Te cuesta más dar o recibir?»</p>
     <div class="why"><b>Por qué funciona</b>Es un toque, sin escribir. Da datos reales para elegir horarios y para saber qué le pesa a la gente.</div>
+    <p class="cta"><b>CTA</b>«El regalo está en la bio: cinco minutos y te lo llevas» → <a href="#suscripcion">página de suscripción</a></p>
   </div>
 
   <div class="idea">
     <h4>El deslizador de emoji</h4>
     <p>«¿Cómo llegas hoy al cuerpo?» con el emoji que se arrastra de cansado a despierto.</p>
     <div class="why"><b>Por qué funciona</b>Mide temperatura en dos segundos y casi nadie se resiste a moverse el dedo.</div>
+    <p class="cta"><b>CTA</b>«Si esto te ha movido algo, el regalo te lo explica» → <a href="#suscripcion">página de suscripción</a></p>
   </div>
 
   <div class="idea">
     <h4>Esto o aquello</h4>
     <p>Dos fotos de su propio archivo, una encima de otra, y que elijan.</p>
     <div class="why"><b>Por qué funciona</b>Comparar es la decisión más barata que existe. Sirve para elegir portadas y para saber qué imagen representa mejor la escuela.</div>
+    <p class="cta"><b>CTA</b>«La que elijas está dentro del regalo» → <a href="#suscripcion">página de suscripción</a></p>
   </div>
 
   <h3>Para que escriban</h3>
@@ -138,18 +144,21 @@
     <h4>Caja de preguntas con una pregunta concreta</h4>
     <p>No «pregúntame lo que quieras», sino «¿qué te da miedo del primer masaje?» o «¿qué no te atreves a preguntar en clase?».</p>
     <div class="why"><b>Por qué funciona</b>La pregunta cerrada da respuestas utilizables. Las respuestas son material para el feed, para los correos y para lo que se regale después. Se guardan.</div>
+    <p class="cta"><b>CTA</b>«Tu pregunta puede ser la próxima historia. El regalo, mientras, está aquí» → <a href="#suscripcion">página de suscripción</a></p>
   </div>
 
   <div class="idea">
     <h4>Completa la frase</h4>
     <p>«Cuando alguien me toca sin prisa, yo…» con el sticker de preguntas.</p>
     <div class="why"><b>Por qué funciona</b>Media frase ya está puesta: es más fácil terminar que empezar. Y lo que escriben se puede compartir después (con permiso).</div>
+    <p class="cta"><b>CTA</b>«Si has escrito algo, el regalo te va a servir» → <a href="#suscripcion">página de suscripción</a></p>
   </div>
 
   <div class="idea">
     <h4>Una duda, una respuesta</h4>
     <p>Se elige una pregunta recibida y Sujati la contesta en una historia, hablando a cámara o en audio.</p>
     <div class="why"><b>Por qué funciona</b>Convierte cada duda en una pieza, y la voz de Sujati convierte más que cualquier texto. Se puede hacer serie fija: una cada semana.</div>
+    <p class="cta"><b>CTA</b>«Esta duda está desarrollada en el regalo» → <a href="#suscripcion">página de suscripción</a></p>
   </div>
 
   <h3>Para que se muevan a la suscripción</h3>
@@ -158,12 +167,14 @@
     <h4>El sticker de enlace, una de cada cinco historias</h4>
     <p>Nunca en todas. Se cuenta algo que resuelve el regalo y se pone el enlace en esa misma historia.</p>
     <div class="why"><b>Por qué funciona</b>Si el enlace está siempre, nadie lo toca. Si aparece cuando hay un motivo, sí.</div>
+    <p class="cta"><b>CTA</b>«Toca aquí y te lo mando al correo» → <a href="#suscripcion">página de suscripción</a></p>
   </div>
 
   <div class="idea">
     <h4>El reto corto</h4>
     <p>Se propone un ejercicio de dos minutos sacado del regalo y se pide un sticker de «lo hice» al terminar.</p>
     <div class="why"><b>Por qué funciona</b>Demuestra que el regalo se usa, no se archiva. Quien lo hace ya sabe que lo que viene después le sirve.</div>
+    <p class="cta"><b>CTA</b>«Si lo has hecho, el regalo completo te lleva diez minutos» → <a href="#suscripcion">página de suscripción</a></p>
   </div>
 
   <div class="idea">
@@ -172,6 +183,7 @@
     <div class="why"><b>Por qué funciona</b>Crea un momento y da una razón para volver al perfil. Después del evento queda el destacado con lo que pasó.</div>
   </div>
 
+  <p id="suscripcion" class="box"><strong>A dónde llevan todos estos CTA.</strong> Al mismo sitio: la página de suscripción, una sola pantalla con el titular, el nombre, el correo y la casilla de consentimiento. Ahí se dice que el regalo llega al correo en unos minutos. Esa página todavía no está montada (MLAB-802); hasta entonces los botones no tienen destino real.</p>
   <div class="box"><strong>Tres reglas para las historias.</strong> Una sola pregunta por historia, para no dividir las respuestas. Se contesta cada respuesta en el día, con nombre. Y todo lo que respondan se guarda: es el material de las siguientes publicaciones.</div>
 </div>
 
@@ -199,6 +211,7 @@
 </div>
 
 <p class="muted" style="text-align:center;margin-top:26px">Documento de trabajo · Weaves para Spazio Bodywork®</p>
-</div>
+  <p class="cta"><b>CTA</b>«Antes de que llegue el día, llévate el regalo» → <a href="#suscripcion">página de suscripción</a></p>
+  </div>
 </body>
 </html>
