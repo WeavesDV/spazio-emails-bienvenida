@@ -27,7 +27,7 @@
   .mes{margin:0 0 6px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--plum);border-top:1px solid var(--line);padding-top:14px}
   .mes:first-child{border-top:0;padding-top:0}
   .ev{display:flex;gap:14px;padding:7px 0;border-bottom:1px dotted #efe7e9;align-items:baseline}
-  .ev .d{flex:0 0 96px;font-size:13.5px;color:#5c5560}
+  .ev .d{flex:0 0 128px;font-size:13px;color:#5c5560;letter-spacing:.02em}
   .ev .t{flex:1;font-size:14.5px}
   .ev .t b{font-weight:600}
   table{width:100%;border-collapse:collapse;margin:14px 0 6px;font-size:13.5px}
@@ -35,7 +35,7 @@
   th{background:var(--pale2);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:#6d6370}
   .cta-top a{display:inline-block;background:var(--plum-dk);color:#fff;text-decoration:none;font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:11px 20px;margin:16px 8px 0 0}
   .cta-top a.ghost{background:transparent;color:var(--plum-dk);border:1px solid var(--plum)}
-  @media (max-width:560px){ .card{padding:22px 18px} .ev{display:block} .ev .d{margin-bottom:2px} table{font-size:12.5px} }
+  @media (max-width:560px){ .card{padding:22px 18px} .ev{display:block} .ev .d{margin-bottom:2px;font-weight:600} table{font-size:12.5px} }
 </style>
 </head>
 <body>
@@ -66,49 +66,43 @@
   <h2>Mes a mes</h2>
 
   <p class="mes">Enero</p>
-  <div class="ev"><div class="d">Vie 22</div><div class="t"><span class="badge charla">Charla</span> <b>Charla informativa</b> · Barcelona, 18:30 a 20:00. Presenta la formación de 2027.</div></div>
-  <div class="ev"><div class="d">Sáb 23</div><div class="t"><span class="badge tall">Taller</span> <b>Taller introductorio</b> · Barcelona. Primera toma de contacto con el masaje.</div></div>
-  <div class="ev"><div class="d">Sáb 16 y dom 17</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 4</b> · Madrid.</div></div>
-
+  <div class="ev"><div class="d">sáb 16–17</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 4</b> · Madrid</div></div>
+  <div class="ev"><div class="d">vie 22</div><div class="t"><span class="badge charla">Charla</span> <b>Charla informativa</b> · Barcelona, 18:30 a 20:00. Presenta la formación de 2027</div></div>
+  <div class="ev"><div class="d">sáb 23</div><div class="t"><span class="badge tall">Taller</span> <b>Taller introductorio</b> · Barcelona</div></div>
   <p class="mes">Febrero</p>
-  <div class="ev"><div class="d">Sáb 6</div><div class="t"><span class="badge tall">Taller</span> <b>Taller introductorio</b> · Madrid.</div></div>
-  <div class="ev"><div class="d">Sáb 13 y dom 14</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 5</b> · Madrid.</div></div>
-  <div class="ev"><div class="d">Sáb 20 y dom 21</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 1</b> · Barcelona. <span class="badge inm">Inmersión</span> <b>Inmersión en la esencia</b> · Barcelona. Mismo fin de semana, misma ciudad.</div></div>
-
+  <div class="ev"><div class="d">sáb 6</div><div class="t"><span class="badge tall">Taller</span> <b>Taller introductorio</b> · Madrid</div></div>
+  <div class="ev"><div class="d">sáb 13–14</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 5</b> · Madrid</div></div>
+  <div class="ev"><div class="d">sáb 20–21</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 1</b> · Barcelona. Arranque de la formación de 2027</div></div>
+  <div class="ev"><div class="d">sáb 20–21</div><div class="t"><span class="badge inm">Inmersión</span> <b>Inmersión en la esencia</b> · Barcelona. Mismo fin de semana que el arranque</div></div>
   <p class="mes">Marzo</p>
-  <div class="ev"><div class="d">Sáb 6 y dom 7</div><div class="t"><span class="badge inm">Inmersión</span> <b>Inmersión en la esencia</b> · Málaga, La Libélula.</div></div>
-  <div class="ev"><div class="d">Sáb 13 y dom 14</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 6</b> · Madrid.</div></div>
-  <div class="ev"><div class="d">Sáb 20 y dom 21</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 2</b> · Barcelona.</div></div>
-
+  <div class="ev"><div class="d">sáb 6–7</div><div class="t"><span class="badge inm">Inmersión</span> <b>Inmersión en la esencia</b> · Málaga, La Libélula</div></div>
+  <div class="ev"><div class="d">sáb 13–14</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 6</b> · Madrid</div></div>
+  <div class="ev"><div class="d">sáb 20–21</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 2</b> · Barcelona</div></div>
   <p class="mes">Abril</p>
-  <div class="ev"><div class="d">Sáb 10 y dom 11</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 7</b> · Madrid.</div></div>
-  <div class="ev"><div class="d">Sáb 17 y dom 18</div><div class="t"><span class="badge inm">Inmersión</span> <b>Inmersión en la esencia</b> · Madrid.</div></div>
-  <div class="ev"><div class="d">Sáb 24 y dom 25</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 3</b> · Barcelona.</div></div>
-
+  <div class="ev"><div class="d">sáb 10–11</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 7</b> · Madrid</div></div>
+  <div class="ev"><div class="d">sáb 17–18</div><div class="t"><span class="badge inm">Inmersión</span> <b>Inmersión en la esencia</b> · Madrid</div></div>
+  <div class="ev"><div class="d">sáb 24–25</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 3</b> · Barcelona</div></div>
   <p class="mes">Mayo</p>
-  <div class="ev"><div class="d">Sáb 8 y dom 9</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 8</b> · Madrid.</div></div>
-  <div class="ev"><div class="d">Sáb 22 y dom 23</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 4</b> · Barcelona.</div></div>
-
+  <div class="ev"><div class="d">sáb 8–9</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 8</b> · Madrid</div></div>
+  <div class="ev"><div class="d">sáb 22–23</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 4</b> · Barcelona</div></div>
   <p class="mes">Junio</p>
-  <div class="ev"><div class="d">Sáb 5</div><div class="t"><span class="badge tall">Taller</span> <b>Taller introductorio</b> · Madrid.</div></div>
-  <div class="ev"><div class="d">Sáb 12 y dom 13</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 9</b> · Madrid.</div></div>
-  <div class="ev"><div class="d">Sáb 19 y dom 20</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 5</b> · Barcelona.</div></div>
-
+  <div class="ev"><div class="d">sáb 5</div><div class="t"><span class="badge tall">Taller</span> <b>Taller introductorio</b> · Madrid</div></div>
+  <div class="ev"><div class="d">sáb 12–13</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 9</b> · Madrid</div></div>
+  <div class="ev"><div class="d">sáb 19–20</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 5</b> · Barcelona</div></div>
   <p class="mes">Julio</p>
-  <div class="ev"><div class="d">Sáb 3 y dom 4</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 10</b> · Madrid, cierre. <span class="badge anual">Anual</span> <b>Módulo 6</b> · Barcelona.</div></div>
-  <p class="muted" style="margin-top:10px">Agosto: sin programación.</p>
-
+  <div class="ev"><div class="d">sáb 3–4</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 10</b> · Madrid. Cierre de la formación</div></div>
+  <div class="ev"><div class="d">sáb 3–4</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 6</b> · Barcelona</div></div>
+  <p class="mes">Agosto</p>
+  <div class="ev"><div class="d">—</div><div class="t">Sin programación. Se prepara el segundo semestre.</div></div>
   <p class="mes">Septiembre</p>
-  <div class="ev"><div class="d">Sáb 18 y dom 19</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 7</b> · Barcelona.</div></div>
-
+  <div class="ev"><div class="d">sáb 18–19</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 7</b> · Barcelona</div></div>
   <p class="mes">Octubre</p>
-  <div class="ev"><div class="d">Sáb 16 y dom 17</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 8</b> · Barcelona.</div></div>
-
+  <div class="ev"><div class="d">sáb 16–17</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 8</b> · Barcelona</div></div>
   <p class="mes">Noviembre</p>
-  <div class="ev"><div class="d">Sáb 13 y dom 14</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 9</b> · Barcelona.</div></div>
-
+  <div class="ev"><div class="d">sáb 13–14</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 9</b> · Barcelona</div></div>
   <p class="mes">Diciembre</p>
-  <div class="ev"><div class="d">Sáb 11 y dom 12</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 10</b> · Barcelona, cierre del año.</div></div>
+  <div class="ev"><div class="d">sáb 11–12</div><div class="t"><span class="badge anual">Anual</span> <b>Módulo 10</b> · Barcelona. Cierre del año</div></div>
+</div>
 </div>
 
 <div class="card">
